@@ -1,0 +1,422 @@
+/* Base Stuff */
+html {
+    scroll-snap-type: none;
+}
+ 
+body {
+    font-family: 'Century Gothic', sans-serif;
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #3b3a30;
+    background-color: #f0ede5;
+    padding-top: 280px;
+    padding-bottom: 60px;
+}
+ 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ 
+h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #3b3a30;
+    font-family: 'Century Gothic';
+}
+ 
+/* Header Stuff */
+header {
+    background-color: #55a71e;
+    color: #f0ede5;
+    padding: 0.5rem 1rem;
+    border-bottom: 4px solid #3b3a30;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    top: 0;
+}
+ 
+.logo {
+    width: 500px;
+    height: 250px;
+    padding: 10px;
+    margin-left: 6rem;
+}
+ 
+nav {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 5rem;
+}
+ 
+nav a {
+    padding: 0.5rem 4rem;
+    color: #3b3030;
+    font-weight: bold;
+    font-size: 45px !important;
+    font-family: 'Century Gothic';
+}
+ 
+/* Section Stuff */
+section {
+    padding: 80px 20px;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #eee;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    scroll-snap-align: start;
+    scroll-margin-top: 280px;
+}
+ 
+#Main {
+    min-height: unset;
+    padding: 20px;
+    margin-bottom: 0;
+}
+ 
+#about, #mission-vision, #Reports, .Bikes, #advocacy {
+    max-width: 100%;
+    margin: 0 4rem;
+}
+#about img {
+    width: 100%;
+    height: auto;
+}
+ 
+#mission-vision h2 {
+    margin-bottom: 0.5rem;
+}
+ 
+#advocacy {
+    align-items: center;
+    min-height: unset;
+}
+ 
+#Reports {
+    align-items: center;
+}
+ 
+#BargainBikes {
+    align-items: start;
+    margin-left: 100px;
+    min-height: unset;
+}
+ 
+#Education {
+    min-height: 90vh;
+    margin: 2rem 4rem;
+    border-bottom: none;
+}
+ 
+#Education img {
+    width: 100%;
+    height: auto;
+    display: block;
+    
+}
+ 
+#RiderEducation {
+    min-height: unset;
+    margin: 2rem 4rem;
+    border-bottom: none;
+}
+ 
+#FAQ {
+    min-height: unset;
+}
+ 
+#FAQ .grid {
+    align-items: start;
+}
+ 
+/* Grid Stuff */
+.grid {
+    display: grid;
+    gap: 4rem;
+}
+ 
+.grid-2 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+ 
+#mission-vision .grid {
+    align-items: center;
+}
+ 
+#Bikes .grid {
+    align-items: left;
+}
+ 
+#advocacy .grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 0;
+}
+ 
+#Education .grid {
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+ 
+/* Card Stuff */
+.card {
+    background-color: #f0ede5;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(59, 58, 48, 0.2);
+    border: 2px solid #55a71e;
+    overflow: auto;
+}
+ 
+/* Button Stuff */
+.btn {
+    display: inline-block;
+    background-color: #8b8a5f;
+    color: #f0e7e5;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: bold;
+    font-family: 'Century Gothic';
+    transition: background 0.3s;
+}
+ 
+.btn:hover {
+    background-color: #6a6946;
+}
+ 
+/* Hero stuff */
+.hero {
+    background: url('https://www.dubuquebikecoop.org/wp-content/uploads/2019/10/IMG_5824-1024x683.jpg') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #3b3a30;
+    text-align: center;
+    position: relative;
+}
+ 
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(240, 237, 229, 0.7);
+}
+ 
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+ 
+.hero-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    font-family: 'Century Gothic';
+}
+ 
+.hero-content a {
+    background-color: #55a71e;
+    padding: 0.8rem 1.5rem;
+    color: #f0ede5;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+ 
+.hero-content a:hover {
+    background-color: #6a6946;
+}
+ 
+/* Footer Stuff */
+footer {
+    background-color: #55a71e;
+    color: #f0ede5;
+    padding: 0 0.5rem;
+    border-top: 4px solid #3b3a30;
+    position: fixed;
+    width: 100%;
+    font-size: 20px;
+    bottom: 0;
+}
+ 
+.footer-content {
+    display: flex;
+    max-width: 1500px;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.3rem 0.5rem;
+}
+ 
+/* Link Stuff */
+section a:link {
+    color: rgb(40, 152, 197);
+    text-decoration: underline;
+}
+ 
+section a:visited {
+    color: rgb(150, 62, 233);
+    text-decoration: underline;
+}
+ 
+section a:hover {
+    color: rgb(16, 124, 124);
+    text-decoration: underline;
+}
+ 
+section a:active {
+    color: blue;
+    text-decoration: underline;
+}
+ 
+footer a:link {
+    color: rgb(40, 152, 197);
+    text-decoration: underline;
+}
+ 
+footer a:visited {
+    color: rgb(150, 62, 233);
+    text-decoration: underline;
+}
+ 
+footer a:hover {
+    color: rgb(16, 124, 124);
+    text-decoration: underline;
+}
+ 
+footer a:active {
+    color: blue;
+    text-decoration: underline;
+}
+ 
+/* Tablet Stuff */
+@media (max-width: 900px) {
+    nav a {
+        font-size: 28px !important;
+        padding: 0.5rem 1rem;
+    }
+ 
+    nav {
+        gap: 1rem;
+    }
+ 
+    .logo {
+        width: 300px;
+        height: 150px;
+    }
+ 
+    #about, #mission-vision, #Reports, #Bikes, #advocacy {
+        margin: 0 2rem;
+    }
+ 
+    body { padding-top: 180px; }
+    section { scroll-margin-top: 180px; }
+}
+/*Macbook fix attempt*/
+@media (min-width: 901px) and (max-width: 1599px) {
+    .logo {
+        width: clamp(160px, 18vw, 360px);
+        height: auto;
+    }
+ 
+    nav a {
+        font-size: clamp(13px, 1.5vw, 22px) !important;
+        padding: 0.4rem clamp(0.4rem, 1vw, 1.5rem);
+    }
+ 
+    nav { gap: clamp(0.2rem, 1vw, 1.5rem); }
+ 
+    /* Header is now 80–120px tall; */
+    body { padding-top: 160px; }
+    section { scroll-margin-top: 160px; }
+}
+ 
+/* Mobile Stuff */
+@media (max-width: 600px) {
+ 
+    body {
+        font-size: 18px;
+        padding-bottom: 60px;
+    }
+ 
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 0.75rem;
+    }
+ 
+    .logo {
+        width: 200px;
+        height: 100px;
+        margin-left: 0;
+    }
+ 
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.25rem;
+        width: 100%;
+    }
+ 
+    nav a {
+        font-size: 16px !important;
+        padding: 0.4rem 0.75rem;
+    }
+ 
+    section {
+        padding: 40px 15px;
+        min-height: unset;
+        scroll-margin-top: 140px;
+    }
+ 
+    #about, #mission-vision, #Reports, #Bikes, #advocacy {
+        margin: 0 1rem;
+    }
+ 
+    .grid-2 {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+ 
+    #Education .grid {
+        grid-template-columns: 1fr;
+    }
+ 
+    #BargainBikes {
+        margin-left: 0;
+    }
+ 
+    img {
+        width: 100% !important;
+        height: auto !important;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+    }
+ 
+    footer {
+        font-size: 12px;
+        padding: 0 0.25rem;
+    }
+ 
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.25rem;
+        
+    }
+     .footer-content p {
+        margin: 0;
+    }
+}
+ 
